@@ -1,0 +1,7 @@
+{
+  "name": "JobRizz - Career & Hiring Ecosystem",
+  "description": "An all-in-one platform for B2B hiring, skill assessments, AI-driven resume analysis, and career guidance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
